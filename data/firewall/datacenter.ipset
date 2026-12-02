@@ -4688,6 +4688,7 @@ add datacenter-v4 64.176.144.0/21
 add datacenter-v4 64.176.160.0/19
 add datacenter-v4 64.176.192.0/18
 add datacenter-v4 64.177.0.0/17
+add datacenter-v4 64.177.224.0/19
 add datacenter-v4 64.181.132.0/24
 add datacenter-v4 64.181.136.0/22
 add datacenter-v4 64.181.140.0/23
@@ -5168,6 +5169,7 @@ add datacenter-v4 103.3.60.0/22
 add datacenter-v4 103.4.8.0/21
 add datacenter-v4 103.8.172.0/22
 add datacenter-v4 103.13.188.0/23
+add datacenter-v4 103.14.4.0/23
 add datacenter-v4 103.21.244.0/22
 add datacenter-v4 103.22.200.0/22
 add datacenter-v4 103.29.68.0/22

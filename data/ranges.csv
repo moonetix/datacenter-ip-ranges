@@ -1432,6 +1432,7 @@ aws,cloud,100.48.0.0/12,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,103.4.8.0/21,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,103.8.172.0/22,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,103.13.188.0/23,https://ip-ranges.amazonaws.com/ip-ranges.json
+aws,cloud,103.14.4.0/23,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,103.53.48.0/22,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,103.246.148.0/22,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,104.153.112.0/22,https://ip-ranges.amazonaws.com/ip-ranges.json
@@ -6361,6 +6362,7 @@ vultr,cloud,64.176.144.0/21,https://geofeed.constant.com/
 vultr,cloud,64.176.160.0/19,https://geofeed.constant.com/
 vultr,cloud,64.176.192.0/18,https://geofeed.constant.com/
 vultr,cloud,64.177.0.0/17,https://geofeed.constant.com/
+vultr,cloud,64.177.224.0/19,https://geofeed.constant.com/
 vultr,cloud,64.237.32.0/19,https://geofeed.constant.com/
 vultr,cloud,65.20.64.0/18,https://geofeed.constant.com/
 vultr,cloud,66.42.32.0/19,https://geofeed.constant.com/
@@ -27119,6 +27121,8 @@ tor,tor,5.45.102.93/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.45.104.176/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.83.158.7/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.104.86.6/32,https://check.torproject.org/torbulkexitlist
+tor,tor,5.135.200.35/32,https://check.torproject.org/torbulkexitlist
+tor,tor,5.196.129.57/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.230.249.72/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.255.101.10/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.255.102.26/32,https://check.torproject.org/torbulkexitlist
@@ -27136,8 +27140,6 @@ tor,tor,5.255.121.82/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.255.123.164/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.255.125.196/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.255.127.222/32,https://check.torproject.org/torbulkexitlist
-tor,tor,13.60.40.210/32,https://check.torproject.org/torbulkexitlist
-tor,tor,16.171.43.104/32,https://check.torproject.org/torbulkexitlist
 tor,tor,23.94.174.196/32,https://check.torproject.org/torbulkexitlist
 tor,tor,23.95.243.118/32,https://check.torproject.org/torbulkexitlist
 tor,tor,23.128.248.160/28,https://check.torproject.org/torbulkexitlist
@@ -27250,6 +27252,7 @@ tor,tor,51.91.18.151/32,https://check.torproject.org/torbulkexitlist
 tor,tor,51.158.151.177/32,https://check.torproject.org/torbulkexitlist
 tor,tor,54.36.108.162/32,https://check.torproject.org/torbulkexitlist
 tor,tor,57.129.91.235/32,https://check.torproject.org/torbulkexitlist
+tor,tor,57.129.201.204/32,https://check.torproject.org/torbulkexitlist
 tor,tor,61.220.100.193/32,https://check.torproject.org/torbulkexitlist
 tor,tor,62.83.136.213/32,https://check.torproject.org/torbulkexitlist
 tor,tor,62.83.138.149/32,https://check.torproject.org/torbulkexitlist
@@ -27275,7 +27278,6 @@ tor,tor,69.12.83.15/32,https://check.torproject.org/torbulkexitlist
 tor,tor,69.12.83.131/32,https://check.torproject.org/torbulkexitlist
 tor,tor,69.12.83.253/32,https://check.torproject.org/torbulkexitlist
 tor,tor,69.163.77.166/32,https://check.torproject.org/torbulkexitlist
-tor,tor,76.13.125.20/32,https://check.torproject.org/torbulkexitlist
 tor,tor,77.48.28.193/32,https://check.torproject.org/torbulkexitlist
 tor,tor,77.48.28.204/32,https://check.torproject.org/torbulkexitlist
 tor,tor,77.48.28.237/32,https://check.torproject.org/torbulkexitlist
@@ -27288,10 +27290,10 @@ tor,tor,80.67.172.162/32,https://check.torproject.org/torbulkexitlist
 tor,tor,80.241.60.207/32,https://check.torproject.org/torbulkexitlist
 tor,tor,81.16.33.42/32,https://check.torproject.org/torbulkexitlist
 tor,tor,81.17.28.95/32,https://check.torproject.org/torbulkexitlist
+tor,tor,81.90.116.77/32,https://check.torproject.org/torbulkexitlist
 tor,tor,81.172.149.212/32,https://check.torproject.org/torbulkexitlist
 tor,tor,81.181.104.22/32,https://check.torproject.org/torbulkexitlist
 tor,tor,81.235.248.94/32,https://check.torproject.org/torbulkexitlist
-tor,tor,82.39.155.146/32,https://check.torproject.org/torbulkexitlist
 tor,tor,82.39.155.148/32,https://check.torproject.org/torbulkexitlist
 tor,tor,82.39.155.191/32,https://check.torproject.org/torbulkexitlist
 tor,tor,82.118.248.205/32,https://check.torproject.org/torbulkexitlist
@@ -27305,7 +27307,6 @@ tor,tor,82.221.128.191/32,https://check.torproject.org/torbulkexitlist
 tor,tor,82.221.131.5/32,https://check.torproject.org/torbulkexitlist
 tor,tor,82.221.131.71/32,https://check.torproject.org/torbulkexitlist
 tor,tor,82.221.139.190/32,https://check.torproject.org/torbulkexitlist
-tor,tor,83.141.81.227/32,https://check.torproject.org/torbulkexitlist
 tor,tor,84.16.224.227/32,https://check.torproject.org/torbulkexitlist
 tor,tor,84.19.182.20/32,https://check.torproject.org/torbulkexitlist
 tor,tor,84.212.206.202/32,https://check.torproject.org/torbulkexitlist
@@ -27325,6 +27326,7 @@ tor,tor,87.118.122.51/32,https://check.torproject.org/torbulkexitlist
 tor,tor,87.243.108.53/32,https://check.torproject.org/torbulkexitlist
 tor,tor,89.58.26.216/32,https://check.torproject.org/torbulkexitlist
 tor,tor,89.58.41.156/32,https://check.torproject.org/torbulkexitlist
+tor,tor,89.147.110.251/32,https://check.torproject.org/torbulkexitlist
 tor,tor,89.234.157.254/32,https://check.torproject.org/torbulkexitlist
 tor,tor,90.184.10.74/32,https://check.torproject.org/torbulkexitlist
 tor,tor,91.92.109.43/32,https://check.torproject.org/torbulkexitlist
@@ -27338,7 +27340,6 @@ tor,tor,91.208.75.156/32,https://check.torproject.org/torbulkexitlist
 tor,tor,91.208.75.178/32,https://check.torproject.org/torbulkexitlist
 tor,tor,91.208.75.239/32,https://check.torproject.org/torbulkexitlist
 tor,tor,91.219.236.101/32,https://check.torproject.org/torbulkexitlist
-tor,tor,91.244.197.217/32,https://check.torproject.org/torbulkexitlist
 tor,tor,92.118.39.123/32,https://check.torproject.org/torbulkexitlist
 tor,tor,92.119.164.208/32,https://check.torproject.org/torbulkexitlist
 tor,tor,92.246.84.133/32,https://check.torproject.org/torbulkexitlist
@@ -27396,6 +27397,7 @@ tor,tor,104.167.241.224/32,https://check.torproject.org/torbulkexitlist
 tor,tor,104.167.242.116/31,https://check.torproject.org/torbulkexitlist
 tor,tor,104.167.242.118/32,https://check.torproject.org/torbulkexitlist
 tor,tor,104.168.0.177/32,https://check.torproject.org/torbulkexitlist
+tor,tor,104.168.32.28/32,https://check.torproject.org/torbulkexitlist
 tor,tor,104.219.236.100/32,https://check.torproject.org/torbulkexitlist
 tor,tor,104.223.85.48/32,https://check.torproject.org/torbulkexitlist
 tor,tor,104.244.72.115/32,https://check.torproject.org/torbulkexitlist
@@ -27447,6 +27449,7 @@ tor,tor,136.244.111.163/32,https://check.torproject.org/torbulkexitlist
 tor,tor,137.220.120.168/32,https://check.torproject.org/torbulkexitlist
 tor,tor,138.59.18.110/32,https://check.torproject.org/torbulkexitlist
 tor,tor,138.197.124.121/32,https://check.torproject.org/torbulkexitlist
+tor,tor,138.226.243.223/32,https://check.torproject.org/torbulkexitlist
 tor,tor,139.99.8.57/32,https://check.torproject.org/torbulkexitlist
 tor,tor,139.99.172.11/32,https://check.torproject.org/torbulkexitlist
 tor,tor,139.162.208.30/32,https://check.torproject.org/torbulkexitlist
@@ -27459,6 +27462,7 @@ tor,tor,142.249.174.14/32,https://check.torproject.org/torbulkexitlist
 tor,tor,142.254.112.221/32,https://check.torproject.org/torbulkexitlist
 tor,tor,143.20.166.14/32,https://check.torproject.org/torbulkexitlist
 tor,tor,143.20.185.77/32,https://check.torproject.org/torbulkexitlist
+tor,tor,146.19.198.230/32,https://check.torproject.org/torbulkexitlist
 tor,tor,147.90.234.30/32,https://check.torproject.org/torbulkexitlist
 tor,tor,147.90.234.34/32,https://check.torproject.org/torbulkexitlist
 tor,tor,147.90.234.63/32,https://check.torproject.org/torbulkexitlist
@@ -27516,9 +27520,11 @@ tor,tor,161.97.160.86/32,https://check.torproject.org/torbulkexitlist
 tor,tor,161.129.68.162/32,https://check.torproject.org/torbulkexitlist
 tor,tor,162.19.7.11/32,https://check.torproject.org/torbulkexitlist
 tor,tor,162.208.125.10/32,https://check.torproject.org/torbulkexitlist
+tor,tor,162.210.173.17/32,https://check.torproject.org/torbulkexitlist
 tor,tor,162.216.18.62/32,https://check.torproject.org/torbulkexitlist
 tor,tor,162.251.5.152/32,https://check.torproject.org/torbulkexitlist
 tor,tor,165.73.242.163/32,https://check.torproject.org/torbulkexitlist
+tor,tor,165.154.241.8/32,https://check.torproject.org/torbulkexitlist
 tor,tor,166.70.207.2/32,https://check.torproject.org/torbulkexitlist
 tor,tor,167.160.177.122/32,https://check.torproject.org/torbulkexitlist
 tor,tor,168.222.241.36/32,https://check.torproject.org/torbulkexitlist
@@ -27562,7 +27568,6 @@ tor,tor,178.17.174.164/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.20.55.16/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.20.55.182/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.79.154.219/32,https://check.torproject.org/torbulkexitlist
-tor,tor,178.83.122.52/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.162.175.5/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.170.25.112/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.175.148.155/32,https://check.torproject.org/torbulkexitlist
@@ -27655,7 +27660,6 @@ tor,tor,185.243.218.225/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.243.218.226/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.243.218.231/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.243.218.232/31,https://check.torproject.org/torbulkexitlist
-tor,tor,185.244.149.73/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.244.192.175/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.244.192.184/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.246.84.179/32,https://check.torproject.org/torbulkexitlist
@@ -27714,6 +27718,7 @@ tor,tor,192.255.201.6/32,https://check.torproject.org/torbulkexitlist
 tor,tor,193.26.115.229/32,https://check.torproject.org/torbulkexitlist
 tor,tor,193.36.132.21/32,https://check.torproject.org/torbulkexitlist
 tor,tor,193.105.134.150/32,https://check.torproject.org/torbulkexitlist
+tor,tor,193.105.134.155/32,https://check.torproject.org/torbulkexitlist
 tor,tor,193.105.134.254/32,https://check.torproject.org/torbulkexitlist
 tor,tor,193.200.229.243/32,https://check.torproject.org/torbulkexitlist
 tor,tor,193.218.118.85/32,https://check.torproject.org/torbulkexitlist
@@ -27736,6 +27741,7 @@ tor,tor,194.15.115.238/32,https://check.torproject.org/torbulkexitlist
 tor,tor,194.32.107.172/32,https://check.torproject.org/torbulkexitlist
 tor,tor,194.48.248.57/32,https://check.torproject.org/torbulkexitlist
 tor,tor,194.53.137.42/32,https://check.torproject.org/torbulkexitlist
+tor,tor,194.53.137.102/32,https://check.torproject.org/torbulkexitlist
 tor,tor,194.53.137.156/32,https://check.torproject.org/torbulkexitlist
 tor,tor,194.55.167.14/32,https://check.torproject.org/torbulkexitlist
 tor,tor,195.20.205.214/32,https://check.torproject.org/torbulkexitlist
@@ -27756,7 +27762,7 @@ tor,tor,198.98.62.158/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.144.178.155/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.167.206.137/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.167.206.151/32,https://check.torproject.org/torbulkexitlist
-tor,tor,198.167.206.156/32,https://check.torproject.org/torbulkexitlist
+tor,tor,198.167.206.213/32,https://check.torproject.org/torbulkexitlist
 tor,tor,199.19.77.18/32,https://check.torproject.org/torbulkexitlist
 tor,tor,200.122.181.2/32,https://check.torproject.org/torbulkexitlist
 tor,tor,203.55.81.1/32,https://check.torproject.org/torbulkexitlist
@@ -27776,6 +27782,7 @@ tor,tor,204.8.96.176/29,https://check.torproject.org/torbulkexitlist
 tor,tor,204.8.96.184/30,https://check.torproject.org/torbulkexitlist
 tor,tor,204.8.96.188/31,https://check.torproject.org/torbulkexitlist
 tor,tor,204.8.156.142/32,https://check.torproject.org/torbulkexitlist
+tor,tor,204.11.50.131/32,https://check.torproject.org/torbulkexitlist
 tor,tor,204.85.191.7/32,https://check.torproject.org/torbulkexitlist
 tor,tor,204.85.191.8/31,https://check.torproject.org/torbulkexitlist
 tor,tor,204.137.14.53/32,https://check.torproject.org/torbulkexitlist
@@ -27798,6 +27805,7 @@ tor,tor,209.141.45.141/32,https://check.torproject.org/torbulkexitlist
 tor,tor,209.141.46.203/32,https://check.torproject.org/torbulkexitlist
 tor,tor,209.141.55.26/32,https://check.torproject.org/torbulkexitlist
 tor,tor,212.21.66.6/32,https://check.torproject.org/torbulkexitlist
+tor,tor,212.69.167.80/32,https://check.torproject.org/torbulkexitlist
 tor,tor,212.73.134.204/32,https://check.torproject.org/torbulkexitlist
 tor,tor,212.86.121.139/32,https://check.torproject.org/torbulkexitlist
 tor,tor,212.86.121.140/32,https://check.torproject.org/torbulkexitlist
