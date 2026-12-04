@@ -799,6 +799,7 @@ add datacenter-v4 16.15.160.0/19
 add datacenter-v4 16.15.192.0/18
 add datacenter-v4 16.16.0.0/16
 add datacenter-v4 16.18.0.0/15
+add datacenter-v4 16.21.96.0/20
 add datacenter-v4 16.22.0.0/15
 add datacenter-v4 16.24.0.0/13
 add datacenter-v4 16.48.0.0/13
@@ -8911,9 +8912,8 @@ add datacenter-v6 2600:f0fb:c003::/48
 add datacenter-v6 2600:f0fb:c004::/46
 add datacenter-v6 2600:f0fb:c008::/48
 add datacenter-v6 2600:f0fb:c0ff::/56
-add datacenter-v6 2600:f0fb:c800::/46
-add datacenter-v6 2600:f0fb:c804::/47
-add datacenter-v6 2600:f0fb:c806::/48
+add datacenter-v6 2600:f0fb:c800::/45
+add datacenter-v6 2600:f0fb:c808::/48
 add datacenter-v6 2600:f0fb:c900::/49
 add datacenter-v6 2600:f0fb:c900:8000::/51
 add datacenter-v6 2600:f0fb:ca00::/50
