@@ -5,7 +5,6 @@ aws,cloud,1.178.8.0/22,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,1.178.16.0/20,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,1.178.64.0/23,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,1.178.72.0/21,https://ip-ranges.amazonaws.com/ip-ranges.json
-aws,cloud,1.178.86.0/24,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,1.178.88.0/21,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,1.178.100.0/22,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,1.178.172.0/23,https://ip-ranges.amazonaws.com/ip-ranges.json
@@ -3312,7 +3311,7 @@ aws,cloud,2600:f0fb:c000::/47,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,2600:f0fb:c002::/56,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,2600:f0fb:c003::/48,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,2600:f0fb:c004::/46,https://ip-ranges.amazonaws.com/ip-ranges.json
-aws,cloud,2600:f0fb:c008::/48,https://ip-ranges.amazonaws.com/ip-ranges.json
+aws,cloud,2600:f0fb:c008::/47,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,2600:f0fb:c0ff::/56,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,2600:f0fb:c800::/45,https://ip-ranges.amazonaws.com/ip-ranges.json
 aws,cloud,2600:f0fb:c808::/47,https://ip-ranges.amazonaws.com/ip-ranges.json
@@ -14873,12 +14872,7 @@ icloud-private-relay,privacy-relay,104.28.139.8/29,https://mask-api.icloud.com/e
 icloud-private-relay,privacy-relay,104.28.139.16/28,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,104.28.139.32/27,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,104.28.139.64/26,https://mask-api.icloud.com/egress-ip-ranges.csv
-icloud-private-relay,privacy-relay,104.28.139.128/27,https://mask-api.icloud.com/egress-ip-ranges.csv
-icloud-private-relay,privacy-relay,104.28.139.160/29,https://mask-api.icloud.com/egress-ip-ranges.csv
-icloud-private-relay,privacy-relay,104.28.139.168/32,https://mask-api.icloud.com/egress-ip-ranges.csv
-icloud-private-relay,privacy-relay,104.28.139.170/32,https://mask-api.icloud.com/egress-ip-ranges.csv
-icloud-private-relay,privacy-relay,104.28.139.172/30,https://mask-api.icloud.com/egress-ip-ranges.csv
-icloud-private-relay,privacy-relay,104.28.139.176/28,https://mask-api.icloud.com/egress-ip-ranges.csv
+icloud-private-relay,privacy-relay,104.28.139.128/26,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,104.28.139.192/27,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,104.28.139.224/28,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,104.28.139.240/29,https://mask-api.icloud.com/egress-ip-ranges.csv
@@ -14893,6 +14887,7 @@ icloud-private-relay,privacy-relay,104.28.140.16/28,https://mask-api.icloud.com/
 icloud-private-relay,privacy-relay,104.28.140.32/27,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,104.28.140.64/28,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,104.28.140.80/31,https://mask-api.icloud.com/egress-ip-ranges.csv
+icloud-private-relay,privacy-relay,104.28.140.82/32,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,104.28.140.84/30,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,104.28.140.88/30,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,104.28.140.95/32,https://mask-api.icloud.com/egress-ip-ranges.csv
@@ -27069,6 +27064,7 @@ icloud-private-relay,privacy-relay,2a09:bac2:d000::/38,https://mask-api.icloud.c
 icloud-private-relay,privacy-relay,2a09:bac2:d400::/40,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,2a09:bac2:d500::/41,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,2a09:bac2:d580::/43,https://mask-api.icloud.com/egress-ip-ranges.csv
+icloud-private-relay,privacy-relay,2a09:bac2:d5a0::/45,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,2a09:bac3::/35,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,2a09:bac3:2000::/38,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,2a09:bac3:2400::/39,https://mask-api.icloud.com/egress-ip-ranges.csv
@@ -27110,6 +27106,7 @@ icloud-private-relay,privacy-relay,2a09:bac3:d000::/38,https://mask-api.icloud.c
 icloud-private-relay,privacy-relay,2a09:bac3:d400::/40,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,2a09:bac3:d500::/41,https://mask-api.icloud.com/egress-ip-ranges.csv
 icloud-private-relay,privacy-relay,2a09:bac3:d580::/43,https://mask-api.icloud.com/egress-ip-ranges.csv
+icloud-private-relay,privacy-relay,2a09:bac3:d5a0::/45,https://mask-api.icloud.com/egress-ip-ranges.csv
 tor,tor,2.29.201.23/32,https://check.torproject.org/torbulkexitlist
 tor,tor,2.56.10.36/32,https://check.torproject.org/torbulkexitlist
 tor,tor,2.56.119.122/32,https://check.torproject.org/torbulkexitlist
@@ -27297,6 +27294,7 @@ tor,tor,80.67.172.162/32,https://check.torproject.org/torbulkexitlist
 tor,tor,80.241.60.207/32,https://check.torproject.org/torbulkexitlist
 tor,tor,81.16.33.42/32,https://check.torproject.org/torbulkexitlist
 tor,tor,81.17.28.95/32,https://check.torproject.org/torbulkexitlist
+tor,tor,81.90.116.150/32,https://check.torproject.org/torbulkexitlist
 tor,tor,81.172.149.212/32,https://check.torproject.org/torbulkexitlist
 tor,tor,81.181.104.22/32,https://check.torproject.org/torbulkexitlist
 tor,tor,81.235.248.94/32,https://check.torproject.org/torbulkexitlist
@@ -27424,6 +27422,7 @@ tor,tor,107.173.9.76/32,https://check.torproject.org/torbulkexitlist
 tor,tor,107.173.47.117/32,https://check.torproject.org/torbulkexitlist
 tor,tor,107.174.63.120/32,https://check.torproject.org/torbulkexitlist
 tor,tor,107.175.92.69/32,https://check.torproject.org/torbulkexitlist
+tor,tor,107.175.92.78/32,https://check.torproject.org/torbulkexitlist
 tor,tor,107.175.123.189/32,https://check.torproject.org/torbulkexitlist
 tor,tor,107.175.202.162/32,https://check.torproject.org/torbulkexitlist
 tor,tor,107.175.218.3/32,https://check.torproject.org/torbulkexitlist
@@ -27453,7 +27452,6 @@ tor,tor,125.212.241.131/32,https://check.torproject.org/torbulkexitlist
 tor,tor,128.31.0.13/32,https://check.torproject.org/torbulkexitlist
 tor,tor,130.12.182.73/32,https://check.torproject.org/torbulkexitlist
 tor,tor,136.244.111.163/32,https://check.torproject.org/torbulkexitlist
-tor,tor,137.220.120.168/32,https://check.torproject.org/torbulkexitlist
 tor,tor,138.59.18.110/32,https://check.torproject.org/torbulkexitlist
 tor,tor,138.197.124.121/32,https://check.torproject.org/torbulkexitlist
 tor,tor,138.226.243.223/32,https://check.torproject.org/torbulkexitlist
@@ -27511,7 +27509,6 @@ tor,tor,150.40.127.237/32,https://check.torproject.org/torbulkexitlist
 tor,tor,150.40.127.243/32,https://check.torproject.org/torbulkexitlist
 tor,tor,151.240.100.189/32,https://check.torproject.org/torbulkexitlist
 tor,tor,151.240.100.190/32,https://check.torproject.org/torbulkexitlist
-tor,tor,151.242.30.113/32,https://check.torproject.org/torbulkexitlist
 tor,tor,151.242.242.45/32,https://check.torproject.org/torbulkexitlist
 tor,tor,152.53.32.167/32,https://check.torproject.org/torbulkexitlist
 tor,tor,152.53.150.12/32,https://check.torproject.org/torbulkexitlist
@@ -27528,7 +27525,7 @@ tor,tor,160.187.148.71/32,https://check.torproject.org/torbulkexitlist
 tor,tor,161.97.160.86/32,https://check.torproject.org/torbulkexitlist
 tor,tor,161.129.68.162/32,https://check.torproject.org/torbulkexitlist
 tor,tor,162.19.7.11/32,https://check.torproject.org/torbulkexitlist
-tor,tor,162.208.125.10/32,https://check.torproject.org/torbulkexitlist
+tor,tor,162.208.127.115/32,https://check.torproject.org/torbulkexitlist
 tor,tor,162.210.173.17/32,https://check.torproject.org/torbulkexitlist
 tor,tor,162.216.18.62/32,https://check.torproject.org/torbulkexitlist
 tor,tor,162.251.5.152/32,https://check.torproject.org/torbulkexitlist
@@ -27537,7 +27534,6 @@ tor,tor,165.154.241.8/32,https://check.torproject.org/torbulkexitlist
 tor,tor,166.70.207.2/32,https://check.torproject.org/torbulkexitlist
 tor,tor,167.160.177.122/32,https://check.torproject.org/torbulkexitlist
 tor,tor,168.222.241.36/32,https://check.torproject.org/torbulkexitlist
-tor,tor,169.239.183.249/32,https://check.torproject.org/torbulkexitlist
 tor,tor,170.64.129.106/32,https://check.torproject.org/torbulkexitlist
 tor,tor,171.25.193.20/32,https://check.torproject.org/torbulkexitlist
 tor,tor,171.25.193.25/32,https://check.torproject.org/torbulkexitlist
@@ -27772,9 +27768,8 @@ tor,tor,198.98.57.151/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.98.61.60/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.98.62.158/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.144.178.155/32,https://check.torproject.org/torbulkexitlist
-tor,tor,198.167.206.142/32,https://check.torproject.org/torbulkexitlist
-tor,tor,198.167.206.152/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.167.206.235/32,https://check.torproject.org/torbulkexitlist
+tor,tor,198.167.206.238/32,https://check.torproject.org/torbulkexitlist
 tor,tor,199.19.77.18/32,https://check.torproject.org/torbulkexitlist
 tor,tor,200.122.181.2/32,https://check.torproject.org/torbulkexitlist
 tor,tor,203.55.81.1/32,https://check.torproject.org/torbulkexitlist
