@@ -1,0 +1,79 @@
+name: Weekly release
+
+# Publishes a patch version when a range list changed since the last tag,
+# so npm and Composer users get lists that are at most a week old.
+# npm publishing uses trusted publishing (OIDC), so no npm token is stored in the repo.
+
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-ranges
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+
+      - name: Check for range changes since the last release
+        id: check
+        run: |
+          last=$(git describe --tags --abbrev=0 --match 'v*')
+          echo "last=$last" >> "$GITHUB_OUTPUT"
+          if git diff --quiet "$last" HEAD -- data ':(exclude)data/sources.json' ':(exclude)data/SOURCES.md'; then
+            echo "No range changes since $last."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Test
+        if: steps.check.outputs.changed == 'true'
+        run: npm test
+
+      - name: Bump the patch version
+        if: steps.check.outputs.changed == 'true'
+        id: bump
+        run: |
+          npm version patch --no-git-tag-version > /dev/null
+          version=$(node -p "require('./package.json').version")
+          today=$(date -u +%Y-%m-%d)
+          sed -i "s/^version: .*/version: $version/; s/^date-released: .*/date-released: $today/" CITATION.cff
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "today=$today" >> "$GITHUB_OUTPUT"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Release v$version with the lists of $today"
+          git tag "v$version"
+
+      - name: Publish to npm
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          npm install -g npm@11
+          npm publish --provenance --access public
+
+      - name: Push the tag and create the GitHub release
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git push origin HEAD:main "v${{ steps.bump.outputs.version }}"
+          gh release create "v${{ steps.bump.outputs.version }}" --title "v${{ steps.bump.outputs.version }}" --notes "Weekly release with the lists of ${{ steps.bump.outputs.today }}. Code changes, if any, are in CHANGELOG.md; data/SOURCES.md shows the state of every feed."
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

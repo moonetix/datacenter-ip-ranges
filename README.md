@@ -189,7 +189,7 @@ Node 22 or newer, no dependencies, TypeScript declarations included.
 npm install datacenter-ip-ranges
 ```
 
-The package contains the lists as they were at its release. To follow the daily lists, download the raw files and pass `dataDir` (see below), or install from GitHub with `npm install github:moonetix/datacenter-ip-ranges`.
+The package contains the lists as they were at its release, and a new patch version with the current lists is published every week. To follow the daily lists, download the raw files and pass `dataDir` (see below), or install from GitHub with `npm install github:moonetix/datacenter-ip-ranges`.
 
 ```js
 const { isDatacenterIp, lookup } = require('datacenter-ip-ranges');
@@ -233,7 +233,7 @@ PHP 8.1 or newer, one file, no extensions beyond the standard ones.
 composer require moonetix/datacenter-ip-ranges
 ```
 
-Composer autoloads the file. Without Composer, clone the repo (or copy `php/` and `data/` side by side) and include it:
+Composer autoloads the file. Like the npm package, it gets a new patch version with the current lists every week. Without Composer, clone the repo (or copy `php/` and `data/` side by side) and include it:
 
 ```php
 require __DIR__ . '/datacenter-ip-ranges/php/DatacenterIp.php';
@@ -399,6 +399,8 @@ Providers without an official feed are not included. Hetzner, OVHcloud, Scaleway
 ## Updates
 
 [`.github/workflows/update.yml`](.github/workflows/update.yml) runs every day at 03:17 UTC and on demand. It fetches all feeds, rebuilds `data/`, runs the tests, and commits only if a range list changed. A run where only the fetch time moved commits nothing, so the history shows real changes only.
+
+[`.github/workflows/release.yml`](.github/workflows/release.yml) runs every Monday at 05:17 UTC. If a range list changed since the last release, it bumps the patch version, publishes it to npm (with provenance) and tags it, which also updates Packagist, and creates a GitHub release. Code changes are released by hand and listed in the [changelog](CHANGELOG.md).
 
 ```mermaid
 flowchart LR

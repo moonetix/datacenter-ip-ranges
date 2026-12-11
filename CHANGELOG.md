@@ -1,10 +1,16 @@
 # Changelog
 
-All notable changes to the code and to the set of feeds are listed here. Daily range updates are not; see the commit history of `data/` for those.
+All notable changes to the code and to the set of feeds are listed here. Daily range updates are not; see the commit history of `data/` for those. Data-only patch versions, published every week with the current lists, are listed in [Releases](https://github.com/moonetix/datacenter-ip-ranges/releases).
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+
+## [1.4.1] - 2026-12-11
+
+### Changed
+
+- The npm and Composer packages now carry the current lists: a new patch version with the lists of that day is published every week by `.github/workflows/release.yml`. This release has the lists of 2026-12-11.
 
 ## [1.4.0] - 2026-11-20
 
@@ -76,7 +82,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Command line checks `bin/check.js` and `php/check.php`.
 - Daily update workflow and CI workflow.
 
-[Unreleased]: https://github.com/moonetix/datacenter-ip-ranges/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/moonetix/datacenter-ip-ranges/compare/v1.4.1...HEAD
+[1.4.1]: https://github.com/moonetix/datacenter-ip-ranges/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/moonetix/datacenter-ip-ranges/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/moonetix/datacenter-ip-ranges/releases/tag/v1.3.0
 [1.2.0]: https://github.com/moonetix/datacenter-ip-ranges/releases/tag/v1.2.0
