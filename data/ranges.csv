@@ -5980,6 +5980,7 @@ digitalocean,cloud,167.172.0.0/16,https://www.digitalocean.com/geo/google.csv
 digitalocean,cloud,168.144.0.0/17,https://www.digitalocean.com/geo/google.csv
 digitalocean,cloud,168.144.128.0/18,https://www.digitalocean.com/geo/google.csv
 digitalocean,cloud,168.144.192.0/21,https://www.digitalocean.com/geo/google.csv
+digitalocean,cloud,168.144.200.0/22,https://www.digitalocean.com/geo/google.csv
 digitalocean,cloud,168.144.208.0/20,https://www.digitalocean.com/geo/google.csv
 digitalocean,cloud,168.144.228.0/22,https://www.digitalocean.com/geo/google.csv
 digitalocean,cloud,168.144.232.0/21,https://www.digitalocean.com/geo/google.csv
@@ -6553,6 +6554,7 @@ fastly,cdn,2a04:4e42::/31,https://api.fastly.com/public-ip-list
 fastly,cdn,2a04:4e44::/32,https://api.fastly.com/public-ip-list
 github,services,3.41.210.0/24,https://api.github.com/meta
 github,services,3.42.157.0/24,https://api.github.com/meta
+github,services,3.218.4.48/32,https://api.github.com/meta
 github,services,3.219.87.128/32,https://api.github.com/meta
 github,services,4.147.189.192/28,https://api.github.com/meta
 github,services,4.148.0.0/14,https://api.github.com/meta
@@ -6836,7 +6838,15 @@ github,services,13.105.36.32/28,https://api.github.com/meta
 github,services,13.105.36.64/27,https://api.github.com/meta
 github,services,13.105.36.128/25,https://api.github.com/meta
 github,services,13.105.37.0/24,https://api.github.com/meta
-github,services,13.105.49.0/24,https://api.github.com/meta
+github,services,13.105.49.0/28,https://api.github.com/meta
+github,services,13.105.49.16/29,https://api.github.com/meta
+github,services,13.105.49.116/30,https://api.github.com/meta
+github,services,13.105.49.120/30,https://api.github.com/meta
+github,services,13.105.49.124/31,https://api.github.com/meta
+github,services,13.105.49.128/28,https://api.github.com/meta
+github,services,13.105.49.144/29,https://api.github.com/meta
+github,services,13.105.49.184/29,https://api.github.com/meta
+github,services,13.105.49.192/26,https://api.github.com/meta
 github,services,13.105.53.0/25,https://api.github.com/meta
 github,services,13.105.53.192/26,https://api.github.com/meta
 github,services,13.105.60.0/25,https://api.github.com/meta
@@ -7744,6 +7754,7 @@ github,services,23.102.192.0/21,https://api.github.com/meta
 github,services,23.102.202.0/23,https://api.github.com/meta
 github,services,23.102.204.0/22,https://api.github.com/meta
 github,services,23.102.208.0/20,https://api.github.com/meta
+github,services,32.200.197.244/32,https://api.github.com/meta
 github,services,34.202.115.28/32,https://api.github.com/meta
 github,services,34.202.143.207/32,https://api.github.com/meta
 github,services,34.223.158.89/32,https://api.github.com/meta
@@ -8827,6 +8838,7 @@ github,services,40.126.62.128/25,https://api.github.com/meta
 github,services,40.126.202.0/24,https://api.github.com/meta
 github,services,40.127.96.0/20,https://api.github.com/meta
 github,services,40.127.128.0/17,https://api.github.com/meta
+github,services,44.198.14.121/32,https://api.github.com/meta
 github,services,44.228.147.113/32,https://api.github.com/meta
 github,services,48.192.0.0/16,https://api.github.com/meta
 github,services,48.194.0.0/15,https://api.github.com/meta
@@ -8969,6 +8981,7 @@ github,services,48.221.0.0/16,https://api.github.com/meta
 github,services,48.222.0.0/16,https://api.github.com/meta
 github,services,48.223.128.0/17,https://api.github.com/meta
 github,services,50.16.210.73/32,https://api.github.com/meta
+github,services,50.19.194.180/32,https://api.github.com/meta
 github,services,50.85.0.0/16,https://api.github.com/meta
 github,services,51.5.0.0/22,https://api.github.com/meta
 github,services,51.5.11.0/24,https://api.github.com/meta
@@ -9006,10 +9019,12 @@ github,services,51.145.53.144/28,https://api.github.com/meta
 github,services,51.145.128.0/17,https://api.github.com/meta
 github,services,52.0.228.224/32,https://api.github.com/meta
 github,services,52.7.11.124/32,https://api.github.com/meta
+github,services,52.7.165.50/32,https://api.github.com/meta
 github,services,52.22.155.48/32,https://api.github.com/meta
 github,services,52.23.85.212/32,https://api.github.com/meta
 github,services,52.35.47.185/32,https://api.github.com/meta
 github,services,52.40.23.199/32,https://api.github.com/meta
+github,services,52.73.3.220/32,https://api.github.com/meta
 github,services,52.96.11.0/24,https://api.github.com/meta
 github,services,52.101.0.0/18,https://api.github.com/meta
 github,services,52.101.64.0/21,https://api.github.com/meta
@@ -9461,6 +9476,7 @@ github,services,52.189.0.0/17,https://api.github.com/meta
 github,services,52.189.128.0/18,https://api.github.com/meta
 github,services,52.190.0.0/15,https://api.github.com/meta
 github,services,52.200.10.122/32,https://api.github.com/meta
+github,services,52.202.230.96/32,https://api.github.com/meta
 github,services,52.224.0.0/16,https://api.github.com/meta
 github,services,52.225.0.0/17,https://api.github.com/meta
 github,services,52.225.128.0/21,https://api.github.com/meta
@@ -10053,6 +10069,7 @@ github,services,94.245.123.176/28,https://api.github.com/meta
 github,services,98.64.0.0/16,https://api.github.com/meta
 github,services,98.71.0.0/16,https://api.github.com/meta
 github,services,98.89.53.239/32,https://api.github.com/meta
+github,services,100.48.26.188/32,https://api.github.com/meta
 github,services,100.62.132.232/32,https://api.github.com/meta
 github,services,100.62.139.158/32,https://api.github.com/meta
 github,services,104.40.0.0/16,https://api.github.com/meta
@@ -27143,7 +27160,6 @@ tor,tor,5.2.69.82/31,https://check.torproject.org/torbulkexitlist
 tor,tor,5.2.69.84/31,https://check.torproject.org/torbulkexitlist
 tor,tor,5.2.69.86/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.2.79.190/32,https://check.torproject.org/torbulkexitlist
-tor,tor,5.44.252.164/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.45.98.162/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.45.102.93/32,https://check.torproject.org/torbulkexitlist
 tor,tor,5.45.104.176/32,https://check.torproject.org/torbulkexitlist
@@ -27209,7 +27225,6 @@ tor,tor,31.58.216.15/32,https://check.torproject.org/torbulkexitlist
 tor,tor,31.133.0.235/32,https://check.torproject.org/torbulkexitlist
 tor,tor,35.0.127.52/32,https://check.torproject.org/torbulkexitlist
 tor,tor,37.48.65.88/32,https://check.torproject.org/torbulkexitlist
-tor,tor,37.48.70.156/32,https://check.torproject.org/torbulkexitlist
 tor,tor,37.114.50.18/32,https://check.torproject.org/torbulkexitlist
 tor,tor,37.114.50.27/32,https://check.torproject.org/torbulkexitlist
 tor,tor,37.114.50.142/32,https://check.torproject.org/torbulkexitlist
@@ -27264,6 +27279,7 @@ tor,tor,45.137.69.48/32,https://check.torproject.org/torbulkexitlist
 tor,tor,45.137.201.54/32,https://check.torproject.org/torbulkexitlist
 tor,tor,45.137.201.100/32,https://check.torproject.org/torbulkexitlist
 tor,tor,45.138.12.70/32,https://check.torproject.org/torbulkexitlist
+tor,tor,45.141.117.217/32,https://check.torproject.org/torbulkexitlist
 tor,tor,45.141.117.244/32,https://check.torproject.org/torbulkexitlist
 tor,tor,45.141.119.233/32,https://check.torproject.org/torbulkexitlist
 tor,tor,45.142.106.208/32,https://check.torproject.org/torbulkexitlist
@@ -27285,7 +27301,7 @@ tor,tor,51.158.151.177/32,https://check.torproject.org/torbulkexitlist
 tor,tor,54.36.108.162/32,https://check.torproject.org/torbulkexitlist
 tor,tor,57.129.91.235/32,https://check.torproject.org/torbulkexitlist
 tor,tor,57.129.201.204/32,https://check.torproject.org/torbulkexitlist
-tor,tor,61.220.100.193/32,https://check.torproject.org/torbulkexitlist
+tor,tor,62.83.158.107/32,https://check.torproject.org/torbulkexitlist
 tor,tor,62.84.172.195/32,https://check.torproject.org/torbulkexitlist
 tor,tor,62.133.45.2/32,https://check.torproject.org/torbulkexitlist
 tor,tor,62.182.84.146/32,https://check.torproject.org/torbulkexitlist
@@ -27297,7 +27313,6 @@ tor,tor,64.190.76.12/31,https://check.torproject.org/torbulkexitlist
 tor,tor,64.190.76.14/32,https://check.torproject.org/torbulkexitlist
 tor,tor,65.87.223.26/32,https://check.torproject.org/torbulkexitlist
 tor,tor,65.108.73.62/32,https://check.torproject.org/torbulkexitlist
-tor,tor,66.55.67.190/32,https://check.torproject.org/torbulkexitlist
 tor,tor,66.63.170.103/32,https://check.torproject.org/torbulkexitlist
 tor,tor,66.63.170.141/32,https://check.torproject.org/torbulkexitlist
 tor,tor,66.146.193.33/32,https://check.torproject.org/torbulkexitlist
@@ -27528,6 +27543,7 @@ tor,tor,149.202.79.129/32,https://check.torproject.org/torbulkexitlist
 tor,tor,150.40.102.57/32,https://check.torproject.org/torbulkexitlist
 tor,tor,150.40.125.13/32,https://check.torproject.org/torbulkexitlist
 tor,tor,150.40.125.105/32,https://check.torproject.org/torbulkexitlist
+tor,tor,150.40.125.112/32,https://check.torproject.org/torbulkexitlist
 tor,tor,150.40.126.101/32,https://check.torproject.org/torbulkexitlist
 tor,tor,150.40.126.103/32,https://check.torproject.org/torbulkexitlist
 tor,tor,150.40.126.115/32,https://check.torproject.org/torbulkexitlist
@@ -27613,7 +27629,6 @@ tor,tor,171.25.193.234/31,https://check.torproject.org/torbulkexitlist
 tor,tor,172.81.132.35/32,https://check.torproject.org/torbulkexitlist
 tor,tor,172.81.132.94/32,https://check.torproject.org/torbulkexitlist
 tor,tor,172.104.182.84/32,https://check.torproject.org/torbulkexitlist
-tor,tor,172.105.20.12/32,https://check.torproject.org/torbulkexitlist
 tor,tor,172.232.209.254/32,https://check.torproject.org/torbulkexitlist
 tor,tor,172.234.92.148/32,https://check.torproject.org/torbulkexitlist
 tor,tor,172.234.228.174/32,https://check.torproject.org/torbulkexitlist
@@ -27636,7 +27651,6 @@ tor,tor,178.20.55.16/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.20.55.182/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.79.154.219/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.83.122.52/32,https://check.torproject.org/torbulkexitlist
-tor,tor,178.162.175.5/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.175.148.155/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.218.144.18/32,https://check.torproject.org/torbulkexitlist
 tor,tor,178.218.144.64/32,https://check.torproject.org/torbulkexitlist
@@ -27688,6 +27702,7 @@ tor,tor,185.165.171.84/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.181.60.204/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.181.61.203/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.183.157.214/32,https://check.torproject.org/torbulkexitlist
+tor,tor,185.186.76.110/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.191.204.254/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.193.52.180/32,https://check.torproject.org/torbulkexitlist
 tor,tor,185.195.71.244/32,https://check.torproject.org/torbulkexitlist
@@ -27752,7 +27767,6 @@ tor,tor,190.120.229.98/32,https://check.torproject.org/torbulkexitlist
 tor,tor,190.211.254.97/32,https://check.torproject.org/torbulkexitlist
 tor,tor,190.211.254.218/32,https://check.torproject.org/torbulkexitlist
 tor,tor,190.211.254.232/32,https://check.torproject.org/torbulkexitlist
-tor,tor,191.101.136.75/32,https://check.torproject.org/torbulkexitlist
 tor,tor,192.3.47.172/32,https://check.torproject.org/torbulkexitlist
 tor,tor,192.3.73.147/32,https://check.torproject.org/torbulkexitlist
 tor,tor,192.3.118.67/32,https://check.torproject.org/torbulkexitlist
@@ -27831,7 +27845,7 @@ tor,tor,198.98.57.151/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.98.61.60/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.98.62.158/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.144.178.155/32,https://check.torproject.org/torbulkexitlist
-tor,tor,198.167.206.176/32,https://check.torproject.org/torbulkexitlist
+tor,tor,198.167.206.144/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.167.206.191/32,https://check.torproject.org/torbulkexitlist
 tor,tor,198.167.206.247/32,https://check.torproject.org/torbulkexitlist
 tor,tor,199.19.77.18/32,https://check.torproject.org/torbulkexitlist

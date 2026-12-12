@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:28:33Z",
+  "updated_at": "2026-12-12T03:26:51Z",
   "datacenter_categories": [
     "cloud",
     "cdn",
@@ -25,7 +25,7 @@
       "status": "ok",
       "ipv4": 1764,
       "ipv6": 2367,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "google-cloud",
@@ -38,7 +38,7 @@
       "status": "ok",
       "ipv4": 468,
       "ipv6": 28,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "google-services",
@@ -51,7 +51,7 @@
       "status": "ok",
       "ipv4": 300,
       "ipv6": 98,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "oracle-cloud",
@@ -64,7 +64,7 @@
       "status": "ok",
       "ipv4": 812,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "digitalocean",
@@ -75,9 +75,9 @@
       "terms": "Self-published RFC 8805 geofeed, linked from the DigitalOcean docs. No license is stated.",
       "file": "providers/digitalocean.txt",
       "status": "ok",
-      "ipv4": 189,
+      "ipv4": 190,
       "ipv6": 54,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "linode",
@@ -90,7 +90,7 @@
       "status": "ok",
       "ipv4": 241,
       "ipv6": 41,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "vultr",
@@ -103,7 +103,7 @@
       "status": "ok",
       "ipv4": 123,
       "ipv6": 21,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "azure",
@@ -126,7 +126,7 @@
       "status": "ok",
       "ipv4": 15,
       "ipv6": 7,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "fastly",
@@ -139,7 +139,7 @@
       "status": "ok",
       "ipv4": 21,
       "ipv6": 3,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "github",
@@ -150,9 +150,9 @@
       "terms": "GitHub REST API, covered by the GitHub Terms of Service (API Terms).",
       "file": "providers/github.txt",
       "status": "ok",
-      "ipv4": 4043,
+      "ipv4": 4059,
       "ipv6": 2547,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "icloud-private-relay",
@@ -165,7 +165,7 @@
       "status": "ok",
       "ipv4": 3412,
       "ipv6": 10582,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "tor",
@@ -176,9 +176,9 @@
       "terms": "Tor Project data, CC0 1.0 (no copyright).",
       "file": "providers/tor.txt",
       "status": "ok",
-      "ipv4": 755,
+      "ipv4": 752,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "googlebot",
@@ -191,7 +191,7 @@
       "status": "ok",
       "ipv4": 37,
       "ipv6": 22,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "google-special-crawlers",
@@ -204,7 +204,7 @@
       "status": "ok",
       "ipv4": 15,
       "ipv6": 21,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "google-user-fetchers",
@@ -217,7 +217,7 @@
       "status": "ok",
       "ipv4": 105,
       "ipv6": 126,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "google-user-fetchers-google",
@@ -230,7 +230,7 @@
       "status": "ok",
       "ipv4": 39,
       "ipv6": 48,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "bingbot",
@@ -243,7 +243,7 @@
       "status": "ok",
       "ipv4": 29,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "applebot",
@@ -256,7 +256,7 @@
       "status": "ok",
       "ipv4": 12,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "duckduckbot",
@@ -269,7 +269,7 @@
       "status": "ok",
       "ipv4": 484,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "gptbot",
@@ -282,7 +282,7 @@
       "status": "ok",
       "ipv4": 15,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "oai-searchbot",
@@ -295,7 +295,7 @@
       "status": "ok",
       "ipv4": 36,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "chatgpt-user",
@@ -308,7 +308,7 @@
       "status": "ok",
       "ipv4": 338,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "perplexitybot",
@@ -321,7 +321,7 @@
       "status": "ok",
       "ipv4": 7,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "perplexity-user",
@@ -334,7 +334,7 @@
       "status": "ok",
       "ipv4": 3,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "mistralai-user",
@@ -347,7 +347,7 @@
       "status": "ok",
       "ipv4": 4,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "ccbot",
@@ -360,7 +360,7 @@
       "status": "ok",
       "ipv4": 4,
       "ipv6": 1,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     },
     {
       "id": "ahrefsbot",
@@ -373,7 +373,7 @@
       "status": "ok",
       "ipv4": 81,
       "ipv6": 0,
-      "fetched_at": "2026-12-11T03:28:33Z"
+      "fetched_at": "2026-12-12T03:26:51Z"
     }
   ]
 }
