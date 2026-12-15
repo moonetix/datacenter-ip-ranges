@@ -771,6 +771,7 @@ add datacenter-v4 15.248.167.24/30
 add datacenter-v4 15.248.168.0/21
 add datacenter-v4 15.248.176.0/20
 add datacenter-v4 15.248.192.0/30
+add datacenter-v4 15.248.192.4/31
 add datacenter-v4 15.248.193.0/31
 add datacenter-v4 15.248.194.0/23
 add datacenter-v4 15.248.198.0/24
@@ -812,7 +813,8 @@ add datacenter-v4 16.12.96.0/20
 add datacenter-v4 16.12.112.0/21
 add datacenter-v4 16.12.120.0/22
 add datacenter-v4 16.15.0.0/17
-add datacenter-v4 16.15.128.0/21
+add datacenter-v4 16.15.128.0/20
+add datacenter-v4 16.15.144.0/22
 add datacenter-v4 16.15.156.0/22
 add datacenter-v4 16.15.160.0/19
 add datacenter-v4 16.15.192.0/18
