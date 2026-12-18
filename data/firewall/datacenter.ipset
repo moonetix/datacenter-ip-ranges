@@ -5331,7 +5331,6 @@ add datacenter-v4 103.3.60.0/22
 add datacenter-v4 103.4.8.0/21
 add datacenter-v4 103.8.172.0/22
 add datacenter-v4 103.13.188.0/23
-add datacenter-v4 103.14.4.0/23
 add datacenter-v4 103.21.244.0/22
 add datacenter-v4 103.22.200.0/22
 add datacenter-v4 103.29.68.0/22
