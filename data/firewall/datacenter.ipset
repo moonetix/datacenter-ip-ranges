@@ -831,6 +831,7 @@ add datacenter-v4 15.248.164.0/23
 add datacenter-v4 15.248.167.0/28
 add datacenter-v4 15.248.167.16/29
 add datacenter-v4 15.248.167.24/30
+add datacenter-v4 15.248.167.28/31
 add datacenter-v4 15.248.168.0/21
 add datacenter-v4 15.248.176.0/20
 add datacenter-v4 15.248.192.0/29
@@ -3346,6 +3347,7 @@ add datacenter-v4 51.143.0.0/17
 add datacenter-v4 51.144.0.0/16
 add datacenter-v4 51.145.53.144/28
 add datacenter-v4 51.145.128.0/17
+add datacenter-v4 51.151.0.0/18
 add datacenter-v4 51.164.0.0/14
 add datacenter-v4 51.168.0.0/15
 add datacenter-v4 51.170.32.0/19
@@ -4855,6 +4857,8 @@ add datacenter-v4 64.7.200.0/21
 add datacenter-v4 64.15.112.0/20
 add datacenter-v4 64.23.0.0/18
 add datacenter-v4 64.23.128.0/17
+add datacenter-v4 64.27.3.0/24
+add datacenter-v4 64.27.10.0/24
 add datacenter-v4 64.37.64.0/18
 add datacenter-v4 64.41.0.0/18
 add datacenter-v4 64.66.128.0/22
@@ -7423,6 +7427,7 @@ add datacenter-v6 2001:19f0:c000::/38
 add datacenter-v6 2001:19f0:c800::/38
 add datacenter-v6 2001:3fc0:800::/40
 add datacenter-v6 2001:3fc1:4000::/36
+add datacenter-v6 2001:3fc1:6000::/36
 add datacenter-v6 2001:3fc1:8000::/36
 add datacenter-v6 2001:3fc2:8000::/36
 add datacenter-v6 2001:3fc3:800::/40
@@ -8786,6 +8791,7 @@ add datacenter-v6 2600:3c0f:44::/46
 add datacenter-v6 2600:3c0f:48::/47
 add datacenter-v6 2600:3c0f:50::/45
 add datacenter-v6 2600:3c0f:58::/48
+add datacenter-v6 2600:3c0f:61::/48
 add datacenter-v6 2600:3c0f:62::/48
 add datacenter-v6 2600:3c12:100::/40
 add datacenter-v6 2600:3c12:300::/40
@@ -8796,7 +8802,7 @@ add datacenter-v6 2600:3c14::/30
 add datacenter-v6 2600:3c18::/30
 add datacenter-v6 2600:3c1c::/32
 add datacenter-v6 2600:3c1e::/32
-add datacenter-v6 2600:3c20::/32
+add datacenter-v6 2600:3c20::/31
 add datacenter-v6 2600:9000:ddd::/48
 add datacenter-v6 2600:9000:de0::/43
 add datacenter-v6 2600:9000:eee::/48
