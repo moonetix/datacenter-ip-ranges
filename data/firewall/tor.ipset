@@ -5,6 +5,7 @@ create tor-v4 hash:net family inet maxelem 65536
 create tor-v6 hash:net family inet6 maxelem 65536
 add tor-v4 2.29.201.23/32
 add tor-v4 2.56.10.36/32
+add tor-v4 2.56.119.122/32
 add tor-v4 5.2.67.226/32
 add tor-v4 5.2.69.82/31
 add tor-v4 5.2.69.84/31
@@ -545,6 +546,7 @@ add tor-v4 185.186.76.110/32
 add tor-v4 185.191.204.254/32
 add tor-v4 185.193.52.180/32
 add tor-v4 185.195.71.244/32
+add tor-v4 185.205.194.24/32
 add tor-v4 185.207.107.130/32
 add tor-v4 185.207.107.216/32
 add tor-v4 185.220.100.240/28
@@ -687,13 +689,12 @@ add tor-v4 198.98.61.60/32
 add tor-v4 198.98.62.158/32
 add tor-v4 198.144.178.155/32
 add tor-v4 198.167.206.141/32
-add tor-v4 198.167.206.157/32
 add tor-v4 198.167.206.183/32
+add tor-v4 198.167.206.212/32
 add tor-v4 199.19.77.18/32
 add tor-v4 200.122.181.2/32
 add tor-v4 203.55.81.1/32
 add tor-v4 203.55.81.2/32
-add tor-v4 203.202.232.160/32
 add tor-v4 204.8.96.64/28
 add tor-v4 204.8.96.80/29
 add tor-v4 204.8.96.88/31
